@@ -541,3 +541,43 @@ export const admissionsPage = {
   },
 };
 
+/*
+ PLACEHOLDERS: card notes, extension numbers and tour times are invented and must be replaced with real data.
+*/
+export const contact = {
+  label: "CONTACT US",
+  detailsHeading: "Contact details",
+  headingTop: "We are easy to reach,",
+  headingBottom: "and we answer",
+  intro:
+    "Whether it is a question about fees, transport routes or a place in JSS 1, the front office will reply within one working day during term time.",
+  cards: {
+    visitTitle: "Visit the campus",
+    visitNote: "Front gate, single entry, please bring a valid ID.",
+    callTitle: "Call the office",
+    callNote: "Admissions extension 1; accounts extension 2.",
+    emailTitle: "Write to us",
+    emailNote: "For transcripts, address a request to the Principal's office.",
+    hoursTitle: "Office hours",
+    hoursNote: "The gate opens for pupils from 7:00am each school day.",
+  },
+  form: {
+    title: "Send us a message",
+    intro:
+      "Ask about admissions, fees, transport routes, or anything else. The admissions office reads every message.",
+    guardianLabel: "Parent or guardian's name",
+    guardianPlaceholder: "e.g. Mrs. Ifeoma Adeniyi",
+    phoneLabel: "Phone number",
+    phonePlaceholder: "+234 ...",
+    emailLabel: "Email address",
+    emailPlaceholder: "you@example.com",
+    messageLabel: "How can we help?",
+    messagePlaceholder:
+      "Tell us about your child, or ask us anything about fees, transport or the curriculum.",
+    footnote: "We reply within one working day during term time.",
+    submitLabel: "Send Message",
+  },
+  tour:
+    "Guided campus tours run on the first Saturday of every month at 9am, 11am and 1pm. Walk-in visits are welcome any school day between 8:00am and 2:00pm, no appointment needed.",
+};
+
