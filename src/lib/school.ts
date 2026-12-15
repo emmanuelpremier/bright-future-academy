@@ -581,3 +581,24 @@ export const contact = {
     "Guided campus tours run on the first Saturday of every month at 9am, 11am and 1pm. Walk-in visits are welcome any school day between 8:00am and 2:00pm, no appointment needed.",
 };
 
+export const portal = {
+  metaTitle: "School Portal | Bright Future Academy",
+  metaDescription:
+    "Sign in to the Bright Future Academy portal to view report cards, the term calendar and school announcements.",
+  backToHome: "Back to home",
+  heading: "School Portal",
+  subtitle:
+    "Sign in to view report cards, the term calendar and school announcements.",
+  usernameLabel: "Email or student ID",
+  usernamePlaceholder: "you@example.com or student ID",
+  passwordLabel: "Password",
+  passwordPlaceholder: "Your portal password",
+  rememberLabel: "Keep me signed in",
+  submitLabel: "Sign In",
+  forgotPrefix: "Forgotten your password? Call the front office on",
+  forgotSuffix: ".",
+  troublePrefix: "Trouble signing in? Visit the",
+  troubleLink: "contact page",
+  troubleSuffix: "and we will help.",
+};
+

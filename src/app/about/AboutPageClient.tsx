@@ -7,6 +7,7 @@ import Container from "@/components/ui/Container";
 import SectionLabel from "@/components/ui/SectionLabel";
 import Button from "@/components/ui/Button";
 import Reveal from "@/components/motion/Reveal";
+import ImageReveal from "@/components/motion/ImageReveal";
 
 const ICONS: Record<string, React.ComponentType<React.SVGProps<SVGSVGElement>>> = {
   BookOpen,
@@ -21,8 +22,10 @@ export function AboutPageClient() {
       {/* ---- Page Header ---- */}
       <section aria-labelledby="page-header-heading" className="bg-sand py-24">
         <Container>
-          <Reveal>
+          <Reveal delay={0}>
             <SectionLabel className="mb-6">ABOUT THE SCHOOL</SectionLabel>
+          </Reveal>
+          <Reveal delay={0.1}>
             <h1
               id="page-header-heading"
               className="text-3xl sm:text-4xl md:text-5xl font-heading text-navy max-w-2xl leading-tight mb-6"
@@ -30,6 +33,8 @@ export function AboutPageClient() {
               Twenty years of steady,<br />
               serious schooling in Lekki
             </h1>
+          </Reveal>
+          <Reveal delay={0.2}>
             <p className="text-slate max-w-2xl leading-relaxed">
               {aboutPage.headerIntro}
             </p>
@@ -40,27 +45,33 @@ export function AboutPageClient() {
       {/* ---- Our Story ---- */}
       <section aria-labelledby="story-heading" className="bg-cream py-24">
         <Container>
-          <Reveal>
-            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-              <div className="space-y-6">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+            <div className="space-y-6">
+              <Reveal delay={0}>
                 <SectionLabel className="mb-4">OUR STORY</SectionLabel>
+              </Reveal>
+              <Reveal delay={0.1}>
                 <h2
                   id="story-heading"
                   className="text-3xl md:text-4xl font-heading text-navy leading-tight mb-6"
                 >
                   {aboutPage.storyTitle}
                 </h2>
-                {aboutPage.storyParagraphs.map((p, i) => (
-                  <p key={i} className="text-slate leading-relaxed mb-6">
-                    {p}
-                  </p>
-                ))}
-              </div>
-              <div className="relative w-full max-w-[576px] mx-auto lg:mx-0">
+              </Reveal>
+              {aboutPage.storyParagraphs.map((p, i) => (
+                <Reveal key={i} delay={0.2 + i * 0.1}>
+                  <p className="text-slate leading-relaxed mb-6">{p}</p>
+                </Reveal>
+              ))}
+            </div>
+            <div className="relative w-full max-w-[576px] mx-auto lg:mx-0">
+              <Reveal fade={true} delay={0.2}>
                 <div
                   aria-hidden="true"
                   className="absolute -left-4 -top-4 h-full w-full rounded-3xl border border-[#9A6B2F]"
                 />
+              </Reveal>
+              <ImageReveal>
                 <div className="relative aspect-[5/4] rounded-3xl overflow-hidden bg-cream">
                   <Image
                     src="/images/campus-palms.jpg"
@@ -70,112 +81,135 @@ export function AboutPageClient() {
                     sizes="(max-width: 1024px) 100vw, 576px"
                   />
                 </div>
-              </div>
+              </ImageReveal>
             </div>
-          </Reveal>
+          </div>
         </Container>
       </section>
 
       {/* ---- What We Stand For ---- */}
       <section aria-labelledby="standfor-heading" className="bg-[#0F2A44] py-24 text-white">
         <Container>
-          <Reveal>
+          <Reveal delay={0}>
             <SectionLabel className="mb-8">WHAT WE STAND FOR</SectionLabel>
+          </Reveal>
+          <Reveal delay={0}>
             <h2
               id="standfor-heading"
               className="text-3xl md:text-4xl font-heading text-white leading-tight mb-12"
             >
               {aboutPage.standForTitle}
             </h2>
-            <div className="grid lg:grid-cols-2 gap-x-16 gap-y-12">
-              {aboutPage.commitments.map((item, i) => {
-                const Icon = ICONS[item.icon];
-                return (
-                  <div key={i} className="border-l border-white/15 pl-6">
-                    <Icon className="w-5 h-5 text-[#9A6B2F] mb-4" aria-hidden="true" />
-                    <h3 className="text-xl font-medium text-white mb-3">{item.title}</h3>
-                    <p className="text-white/70 text-sm leading-relaxed">{item.body}</p>
-                  </div>
-                );
-              })}
-            </div>
           </Reveal>
+          <div className="grid lg:grid-cols-2 gap-x-16 gap-y-12">
+            {aboutPage.commitments.map((item, i) => {
+              const Icon = ICONS[item.icon];
+              return (
+                <Reveal
+                  key={i}
+                  delay={(i + 1) * 0.1}
+                  y={32}
+                  className="border-l border-white/15 pl-6"
+                >
+                  <Icon className="w-5 h-5 text-[#9A6B2F] mb-4" aria-hidden="true" />
+                  <h3 className="text-xl font-medium text-white mb-3">{item.title}</h3>
+                  <p className="text-white/70 text-sm leading-relaxed">{item.body}</p>
+                </Reveal>
+              );
+            })}
+          </div>
         </Container>
       </section>
 
       {/* ---- Leadership ---- */}
       <section aria-labelledby="leadership-heading" className="bg-cream py-24">
         <Container>
-          <Reveal>
-            <div className="space-y-8">
+          <div className="space-y-8">
+            <Reveal delay={0}>
               <SectionLabel className="mb-4">LEADERSHIP</SectionLabel>
+            </Reveal>
+            <Reveal delay={0}>
               <h2
                 id="leadership-heading"
                 className="text-3xl md:text-4xl font-heading text-navy leading-tight mb-6"
               >
                 {aboutPage.leadershipTitle}
               </h2>
+            </Reveal>
+            <Reveal delay={0}>
               <p className="text-slate max-w-2xl mb-12">{aboutPage.leadershipIntro}</p>
-              <div className="grid md:grid-cols-3 gap-8">
-                {aboutPage.leaders.map((leader, i) => (
-                  <div key={i} className="space-y-4">
-                    <div className="relative aspect-[4/5] rounded-3xl overflow-hidden">
-                      <Image
-                        src={`/images/${leader.image}.jpg`}
-                        alt={`Portrait of ${leader.name}`}
-                        fill
-                        className="object-cover"
-                        sizes="(min-width: 1024px) 33vw, 100vw"
-                      />
-                    </div>
-                    <h3 className="font-heading font-semibold text-lg text-navy">
-                      {leader.name}
-                    </h3>
-                    <p className="text-xs uppercase font-semibold tracking-[0.18em] text-[#9A6B2F] mb-3">
-                      {leader.role}
-                    </p>
-                    <p className="text-slate text-sm leading-relaxed">{leader.bio}</p>
+            </Reveal>
+            <div className="grid md:grid-cols-3 gap-8">
+              {aboutPage.leaders.map((leader, i) => (
+                <Reveal
+                  key={i}
+                  delay={(i + 1) * 0.12}
+                  y={32}
+                  className="space-y-4"
+                >
+                  <div className="relative aspect-[4/5] rounded-3xl overflow-hidden">
+                    <Image
+                      src={`/images/${leader.image}.jpg`}
+                      alt={`Portrait of ${leader.name}`}
+                      fill
+                      className="object-cover"
+                      sizes="(min-width: 1024px) 33vw, 100vw"
+                    />
                   </div>
-                ))}
-              </div>
+                  <h3 className="font-heading font-semibold text-lg text-navy">
+                    {leader.name}
+                  </h3>
+                  <p className="text-xs uppercase font-semibold tracking-[0.18em] text-[#9A6B2F] mb-3">
+                    {leader.role}
+                  </p>
+                  <p className="text-slate text-sm leading-relaxed">{leader.bio}</p>
+                </Reveal>
+              ))}
             </div>
-          </Reveal>
+          </div>
         </Container>
       </section>
 
       {/* ---- Facilities ---- */}
       <section aria-labelledby="facilities-heading" className="bg-sand py-24">
         <Container>
-          <Reveal>
-            <div className="space-y-8">
+          <div className="space-y-8">
+            <Reveal delay={0}>
               <SectionLabel className="mb-4">FACILITIES</SectionLabel>
+            </Reveal>
+            <Reveal delay={0}>
               <h2
                 id="facilities-heading"
                 className="text-3xl md:text-4xl font-heading text-navy leading-tight mb-8"
               >
                 {aboutPage.facilitiesTitle}
               </h2>
-              <div className="grid lg:grid-cols-2 gap-8">
-                {aboutPage.facilities.map((facility, i) => (
-                  <div key={i} className="space-y-4">
-                    <div className="relative aspect-[3/2] rounded-3xl overflow-hidden">
-                      <Image
-                        src={`/images/${facility.image}.jpg`}
-                        alt={facility.title}
-                        fill
-                        className="object-cover"
-                        sizes="(min-width: 1024px) 50vw, 100vw"
-                      />
-                    </div>
-                    <h3 className="font-heading font-semibold text-lg text-navy">
-                      {facility.title}
-                    </h3>
-                    <p className="text-slate text-sm leading-relaxed">{facility.body}</p>
+            </Reveal>
+            <div className="grid lg:grid-cols-2 gap-8">
+              {aboutPage.facilities.map((facility, i) => (
+                <Reveal
+                  key={i}
+                  delay={(i + 1) * 0.1}
+                  y={32}
+                  className="space-y-4"
+                >
+                  <div className="relative aspect-[3/2] rounded-3xl overflow-hidden">
+                    <Image
+                      src={`/images/${facility.image}.jpg`}
+                      alt={facility.title}
+                      fill
+                      className="object-cover"
+                      sizes="(min-width: 1024px) 50vw, 100vw"
+                    />
                   </div>
-                ))}
-              </div>
+                  <h3 className="font-heading font-semibold text-lg text-navy">
+                    {facility.title}
+                  </h3>
+                  <p className="text-slate text-sm leading-relaxed">{facility.body}</p>
+                </Reveal>
+              ))}
             </div>
-          </Reveal>
+          </div>
         </Container>
       </section>
 

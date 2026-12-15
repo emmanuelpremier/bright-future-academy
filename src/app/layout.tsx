@@ -6,6 +6,7 @@ import "@fontsource-variable/inter";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import SiteChrome from "@/components/SiteChrome";
 
 export const metadata: Metadata = {
   title: "Bright Future Academy - Lekki, Lagos",
@@ -20,9 +21,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased" suppressHydrationWarning>
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+        <SiteChrome navbar={<Navbar />} footer={<Footer />}>
+          <main>{children}</main>
+        </SiteChrome>
       </body>
     </html>
   );
