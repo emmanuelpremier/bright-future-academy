@@ -240,7 +240,7 @@ export default function AdmissionsPage() {
                 {content.closing.beforePhone}{" "}
                 <a
                   href={`tel:${school.phones[0].replace(/\s/g, "")}`}
-                  className="rounded-sm text-white underline-offset-4 hover:text-[#B8893B] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8893B] focus-visible:ring-offset-2"
+                  className="whitespace-nowrap rounded-sm text-white underline-offset-4 hover:text-[#B8893B] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8893B] focus-visible:ring-offset-2"
                 >
                   {school.phones[0]}
                 </a>

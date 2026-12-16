@@ -55,7 +55,7 @@ export default function AcademicsLevel({
             <Reveal direction={textDirection} duration={0.9}>
               <h2
                 id={`${level.id}-heading`}
-                className="mb-4 font-heading text-3xl font-semibold text-navy"
+                className="mb-4 font-heading text-3xl font-semibold text-balance text-navy"
               >
                 {level.title}
               </h2>

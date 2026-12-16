@@ -246,7 +246,7 @@ export const academicsPage: AcademicsPageContent = {
       id: "nursery",
       image: "/images/nursery.jpg",
       imageAlt: "Nursery children learning through play in a bright classroom",
-      ages: "AGES 2 – 5",
+      ages: "AGES\u00A02\u00A0\u2013\u00A05",
       names: "PRE-NURSERY · NURSERY 1 · NURSERY 2",
       title: "Pre-Nursery & Nursery",
       paragraph:
@@ -270,8 +270,8 @@ export const academicsPage: AcademicsPageContent = {
       id: "primary",
       image: "/images/primary.jpg",
       imageAlt: "Primary pupils reading together at their desks",
-      ages: "AGES 6 – 11",
-      names: "PRIMARY 1 – 6",
+      ages: "AGES\u00A06\u00A0\u2013\u00A011",
+      names: "PRIMARY\u00A01\u00A0\u2013\u00A06",
       title: "Primary School",
       paragraph:
         "From Primary 1 our pupils follow the Nigerian national curriculum, enriched with international material, so they can sit the Common Entrance Examination with confidence and move on to any strong secondary school.",
@@ -296,9 +296,9 @@ export const academicsPage: AcademicsPageContent = {
       id: "junior-secondary",
       image: "/images/secondary.jpg",
       imageAlt: "Junior secondary students working in a science laboratory",
-      ages: "AGES 12 – 14",
-      names: "JSS 1 – JSS 3",
-      title: "Junior Secondary (JSS 1 – 3)",
+      ages: "AGES\u00A012\u00A0\u2013\u00A014",
+      names: "JSS\u00A01\u00A0\u2013\u00A0JSS\u00A03",
+      title: "Junior Secondary (JSS\u00A01\u00A0\u2013\u00A03)",
       paragraph:
         "The junior secondary years build the habits that carry students through WAEC and beyond: consistent study, laboratory experience from JSS 1, and a broad subject base before BECE.",
       teaching: [
@@ -324,9 +324,9 @@ export const academicsPage: AcademicsPageContent = {
       id: "senior-secondary",
       image: "/images/ict.jpg",
       imageAlt: "Senior students at computers in the ICT and CBT centre",
-      ages: "AGES 15 – 18",
-      names: "SSS 1 – SSS 3",
-      title: "Senior Secondary (SSS 1 – 3)",
+      ages: "AGES\u00A015\u00A0\u2013\u00A018",
+      names: "SSS\u00A01\u00A0\u2013\u00A0SSS\u00A03",
+      title: "Senior Secondary (SSS\u00A01\u00A0\u2013\u00A03)",
       paragraph:
         "Senior students choose between the Science, Commercial and Arts tracks and prepare for WASSCE and NECO under subject specialists who mark for the examining bodies themselves.",
       teaching: [
@@ -424,22 +424,22 @@ export const admissionsPage = {
         tuition: "₦850,000",
       },
       {
-        level: "Primary 1 – 3",
+        level: "Primary\u00A01\u00A0\u2013\u00A03",
         note: "Includes textbooks and excursions",
         tuition: "₦1,100,000",
       },
       {
-        level: "Primary 4 – 6",
+        level: "Primary\u00A04\u00A0\u2013\u00A06",
         note: "Includes Common Entrance preparation",
         tuition: "₦1,250,000",
       },
       {
-        level: "Junior Secondary (JSS 1 – 3)",
+        level: "Junior Secondary (JSS\u00A01\u00A0\u2013\u00A03)",
         note: "Includes laboratory and ICT levies",
         tuition: "₦1,650,000",
       },
       {
-        level: "Senior Secondary (SSS 1 – 3)",
+        level: "Senior Secondary (SSS\u00A01\u00A0\u2013\u00A03)",
         note: "Includes WAEC/NECO registration in SSS 3",
         tuition: "₦1,900,000",
       },
@@ -482,10 +482,10 @@ export const admissionsPage = {
     levelOptions: [
       "Pre-Nursery / Nursery 1",
       "Nursery 2",
-      "Primary 1 – 3",
-      "Primary 4 – 6",
-      "JSS 1 – 3",
-      "SSS 1 – 3",
+      "Primary\u00A01\u00A0\u2013\u00A03",
+      "Primary\u00A04\u00A0\u2013\u00A06",
+      "JSS\u00A01\u00A0\u2013\u00A03",
+      "SSS\u00A01\u00A0\u2013\u00A03",
     ],
     messageLabel: "How can we help?",
     messagePlaceholder:

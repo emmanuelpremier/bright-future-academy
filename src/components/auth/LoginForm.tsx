@@ -123,7 +123,7 @@ export default function LoginForm() {
         {portal.forgotPrefix}{" "}
         <a
           href={`tel:${school.phones[0].replace(/\s/g, "")}`}
-          className="font-semibold text-navy transition-colors hover:text-[#9A6B2F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/50 focus-visible:ring-offset-2 rounded-sm"
+          className="whitespace-nowrap font-semibold text-navy transition-colors hover:text-[#9A6B2F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/50 focus-visible:ring-offset-2 rounded-sm"
         >
           {school.phones[0]}
         </a>
