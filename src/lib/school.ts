@@ -602,3 +602,24 @@ export const portal = {
   troubleSuffix: "and we will help.",
 };
 
+export const notFound = {
+  label: "ERROR 404",
+  heading: "This page has moved or does not exist",
+  paragraph:
+    "The link may be old or mistyped. Use one of the links below, or call the front office and we will help.",
+  homeLabel: "Back to home",
+  contactLabel: "Contact the office",
+  helpfulLinksLabel: "Helpful links",
+  links: [
+    { href: "/about", label: "About" },
+    { href: "/academics", label: "Academics" },
+    { href: "/admissions", label: "Admissions" },
+  ],
+};
+
+export const siteMeta = {
+  name: "Bright Future Academy",
+  tagline: "Nursery, Primary and Secondary School",
+  location: "Lekki, Lagos",
+};
+
